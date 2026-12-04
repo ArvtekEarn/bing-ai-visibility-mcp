@@ -1,6 +1,6 @@
 [project]
 name = "bing-ai-visibility-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read-only MCP server for Bing Webmaster Tools plus Copilot / Bing AI citations: ask Claude which pages Microsoft's AI cites, for which grounding queries, and how that compares with your Bing search clicks"
 readme = "README.md"
 requires-python = ">=3.10"

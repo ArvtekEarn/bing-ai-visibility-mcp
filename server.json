@@ -3,12 +3,12 @@
   "name": "io.github.ArvtekEarn/bing-ai-visibility-mcp",
   "description": "Bing Webmaster search data + Copilot AI citations from AI Performance exports, read-only",
   "repository": {"url": "https://github.com/ArvtekEarn/bing-ai-visibility-mcp", "source": "github"},
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "bing-ai-visibility-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {"type": "stdio"},
       "environmentVariables": [
         {"name": "BING_WEBMASTER_API_KEY", "description": "Bing Webmaster Tools > Settings > API access > API key", "isRequired": true, "isSecret": true},
