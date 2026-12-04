@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ArvtekEarn/bing-ai-visibility-mcp",
+  "description": "Bing Webmaster search data + Copilot AI citations from AI Performance exports, read-only",
+  "repository": {"url": "https://github.com/ArvtekEarn/bing-ai-visibility-mcp", "source": "github"},
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "bing-ai-visibility-mcp",
+      "version": "0.1.0",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {"name": "BING_WEBMASTER_API_KEY", "description": "Bing Webmaster Tools > Settings > API access > API key", "isRequired": true, "isSecret": true},
+        {"name": "BING_SITE_URL", "description": "Default site, exactly as in Bing Webmaster Tools", "isRequired": false, "isSecret": false},
+        {"name": "BING_AI_EXPORTS_DIR", "description": "Folder with your AI Performance CSV/Excel exports", "isRequired": false, "isSecret": false}
+      ]
+    }
+  ]
+}
